@@ -52,6 +52,8 @@ export default {
   "Metres": "Metros",
   // --- next exercise when the rest ends (#1017) ---
   "Next exercise when the rest ends": "Siguiente ejercicio al acabar el descanso",
+  "Prompt to finish after the last set": "Preguntar si quieres terminar después de la última serie",
+  "Ask whether to finish or continue when all sets are complete.": "Al completar todas las series, pregunta si quieres terminar o continuar el entrenamiento.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "En Tarjetas y Enfoque, el siguiente ejercicio aparece solo cuando termina el descanso tras la última serie. Las manos, en el magnesio.",
   // --- voice for spoken cues (voice-146) ---
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "Un clip suena en lugar de la frase. Hasta {0} aquí, de {1} segundos cada uno. Tus clips son tuyos: se sincronizan con tus propios dispositivos y nunca se comparten.",

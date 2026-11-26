@@ -2263,8 +2263,9 @@ function ActiveWorkout() {
     }, true)
     if (editing) return
     if (checked && !quiet) cheerRecord(idx, i)
-    if (workoutDone) workoutCompleteSheet()
-    else if (exJustDone && cardioEntry) useUI.getState().toast(t('Cardio logged'))
+    if (workoutDone) {
+      if (S.promptToFinishWorkout === true) workoutCompleteSheet()
+    } else if (exJustDone && cardioEntry) useUI.getState().toast(t('Cardio logged'))
     else if (exJustDone && m === 'time') useUI.getState().toast(t('Hold logged'))
 
     // One side of a per-side reps set ticked, the other still to go: the set's own rest when it

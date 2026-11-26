@@ -51,6 +51,8 @@ export default {
   "Metres": "公尺",
   // --- next exercise when the rest ends (#1017) ---
   "Next exercise when the rest ends": "休息結束後自動下一個動作",
+  "Prompt to finish after the last set": "最後一組完成後提示結束訓練",
+  "Ask whether to finish or continue when all sets are complete.": "完成所有組數後，詢問要結束還是繼續訓練。",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "在卡片和專注版面中，最後一組後的休息一結束，下一個動作就會自己出現。手不用離開止滑粉。",
   // --- voice for spoken cues (voice-146) ---
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "片段會取代這句話播放。這裡最多 {0} 段，每段 {1} 秒。你的片段只屬於你：只同步到你自己的裝置，絕不分享。",

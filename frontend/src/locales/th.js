@@ -52,6 +52,8 @@ export default {
   "Metres": "เมตร",
   // --- next exercise when the rest ends (#1017) ---
   "Next exercise when the rest ends": "ไปท่าถัดไปเมื่อพักครบ",
+  "Prompt to finish after the last set": "ถามว่าจะจบการออกกำลังกายหลังเซตสุดท้ายหรือไม่",
+  "Ask whether to finish or continue when all sets are complete.": "เมื่อทำครบทุกเซต ให้ถามว่าจะจบการออกกำลังกายหรือทำต่อ",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "ในโหมดการ์ดและโฟกัส ท่าถัดไปจะขึ้นมาเองเมื่อเวลาพักหลังเซ็ตสุดท้ายหมด มือไม่ต้องละจากชอล์ก",
   // --- voice for spoken cues (voice-146) ---
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "คลิปจะเล่นแทนประโยคนี้ ที่นี่ได้สูงสุด {0} คลิป คลิปละ {1} วินาที คลิปของคุณเป็นของคุณ: ซิงก์เฉพาะอุปกรณ์ของคุณเอง และไม่มีวันถูกแชร์",

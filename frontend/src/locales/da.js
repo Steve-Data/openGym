@@ -51,6 +51,8 @@ export default {
   "Bands every set starts with": "Elastikker, som hvert sæt starter med",
   "Metres": "Meter",
   "Next exercise when the rest ends": "Næste øvelse når pausen slutter",
+  "Prompt to finish after the last set": "Spørg om at afslutte træningen efter sidste sæt",
+  "Ask whether to finish or continue when all sets are complete.": "Spørg, om træningen skal afsluttes eller fortsættes, når alle sæt er færdige.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "I Kort og Fokus kommer næste øvelse frem af sig selv, når pausen efter sidste sæt er slut. Hænderne bliver i kridtet.",
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "Et klip afspilles i stedet for replikken. Op til {0} her, {1} sekunder hver. Dine klip er dine: de synkroniseres til dine egne enheder og deles aldrig.",
   "Add a line": "Tilføj en replik",

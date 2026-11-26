@@ -695,6 +695,11 @@ export default function Settings({ page = null, find = null, via = null, entryKe
         </Row>
       </Section>
       <Section title={t('Before and during')}>
+        <Row icon="flag" iconTint="var(--green)" title={t('Prompt to finish after the last set')}
+          subtitle={t('Ask whether to finish or continue when all sets are complete.')}>
+          <Switch aria-label={t('Prompt to finish after the last set')} checked={S.promptToFinishWorkout === true}
+            onChange={v => update(s => { if (v) s.promptToFinishWorkout = true; else delete s.promptToFinishWorkout })} />
+        </Row>
         {/* #930: the Start button starts today's plan in one tap (the default), or asks which
             workout every time. A long press on it always asks. */}
         <Row icon="play" iconTint="var(--green)" title={t('Start button')}

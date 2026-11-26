@@ -455,7 +455,7 @@ describe('the pages', () => {
     mount('workout')
     expect([...host.querySelectorAll('.sect-t')].map(e => e.textContent)).toEqual(['Warm-ups', 'Rest', 'Logging', 'Before and during'])
     expect(titles()).toEqual(['Automatic warm-ups', 'Rest timer', 'Rest between warm-ups', 'Rest before the next exercise', 'Rest-pause rest', 'Effort per set', 'Shown under each exercise', 'Compare sets with last time', 'Record trophies', 'Cheer on a record', 'How close to a record', 'New exercises start with', 'Layout',
-      'Collapse completed exercises', 'Skip completed exercises', 'Next exercise when the rest ends', 'Start button', 'Preview before starting', 'Weigh in before workouts', 'Daily check-in', 'Keep screen awake', 'Exercise animations', 'Live widget', 'Fine-tuning'])
+      'Collapse completed exercises', 'Skip completed exercises', 'Next exercise when the rest ends', 'Prompt to finish after the last set', 'Start button', 'Preview before starting', 'Weigh in before workouts', 'Daily check-in', 'Keep screen awake', 'Exercise animations', 'Live widget', 'Fine-tuning'])
     // QA 10-05: the "screen stays on" line is the awake row's own subtitle, not a section footer
     // that read as if it explained the animations above it.
     expect(rowTitled('Keep screen awake').querySelector('.lrow-s').textContent).toMatch(/^The screen stays on/)
@@ -464,6 +464,20 @@ describe('the pages', () => {
     mount('advanced')
     expect(titles()).toEqual(['Default progression', 'Deload weeks', 'Suggest a deload when I need one', 'Planned sessions start from', 'Last time means', 'Keep timing after target', 'Timed holds start by themselves', 'Weight and reps buttons',
       'Drop and burst shortcuts on every set', 'Swipe actions', 'Exercise chips at the top', 'Muscle map at the top', 'Superset buttons in the exercise header', 'Move, swap and remove buttons below the exercise'])
+  })
+
+  it('defaults the finish prompt to off and saves the choice when toggled', () => {
+    mount('workout')
+    const finishPrompt = () => rowTitled('Prompt to finish after the last set').querySelector('[role="switch"]')
+    expect(finishPrompt().getAttribute('aria-checked')).toBe('false')
+    act(() => finishPrompt().click())
+    expect(mocks.S.promptToFinishWorkout).toBe(true)
+    mount('workout')
+    expect(finishPrompt().getAttribute('aria-checked')).toBe('true')
+    act(() => finishPrompt().click())
+    expect(mocks.S.promptToFinishWorkout).toBeUndefined()
+    mount('workout')
+    expect(finishPrompt().getAttribute('aria-checked')).toBe('false')
   })
 
   it('Default progression shows linear on an older profile and writes S.progDefault', () => {

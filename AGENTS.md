@@ -16,5 +16,5 @@
 
 ## Feature scope
 
-- Make the early workout completion prompt optional, with existing behavior as the default. Reuse the existing workout completion and save paths.
+- Make the last-set workout completion prompt optional and off by default. Reuse the existing workout completion and save paths.
 - Check the upstream Wear OS countdown on the Galaxy Watch before writing watch code. If a gap remains, reuse the upstream watch integration and the phone's existing rest timer state.

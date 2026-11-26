@@ -52,6 +52,8 @@ export default {
   "Metres": "Метри",
   // --- next exercise when the rest ends (#1017) ---
   "Next exercise when the rest ends": "Наступна вправа після відпочинку",
+  "Prompt to finish after the last set": "Запитувати про завершення тренування після останнього підходу",
+  "Ask whether to finish or continue when all sets are complete.": "Після виконання всіх підходів запитувати, завершити тренування чи продовжити.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "У Картках і Фокусі наступна вправа з’являється сама, щойно закінчиться відпочинок після останнього підходу. Руки лишаються в магнезії.",
   // --- voice for spoken cues (voice-146) ---
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "Кліп звучить замість фрази. Тут можна до {0}, кожен до {1} с. Твої кліпи лишаються твоїми: вони синхронізуються лише з твоїми пристроями й нікому не передаються.",
