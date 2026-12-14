@@ -85,6 +85,8 @@ export default {
   "Bands every set starts with": "Kuminauhat, joilla jokainen sarja alkaa",
   "Metres": "Metrit",
   "Next exercise when the rest ends": "Seuraava liike tauon päättyessä",
+  "Prompt to finish after the last set": "Kysy treenin lopettamisesta viimeisen sarjan jälkeen",
+  "Ask whether to finish or continue when all sets are complete.": "Kun kaikki sarjat on tehty, kysy, haluatko lopettaa treenin vai jatkaa.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "Kortit- ja Fokus-näkymissä seuraava liike tulee esiin itsestään, kun viimeisen sarjan jälkeinen tauko päättyy. Kädet pysyvät magnesiumissa.",
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "Klippi toistetaan repliikin sijaan. Tänne mahtuu enintään {0}, kukin {1} sekuntia. Klippisi pysyvät ominasi: ne synkronoituvat vain omille laitteillesi eikä niitä koskaan jaeta.",
   "Add a line": "Lisää repliikki",

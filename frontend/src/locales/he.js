@@ -85,6 +85,8 @@ export default {
   "Bands every set starts with": "הגומיות שכל סט מתחיל איתן",
   "Metres": "מטרים",
   "Next exercise when the rest ends": "התרגיל הבא בסוף המנוחה",
+  "Prompt to finish after the last set": "לשאול אם לסיים אחרי הסט האחרון",
+  "Ask whether to finish or continue when all sets are complete.": "כשכל הסטים הושלמו, לשאול אם לסיים את האימון או להמשיך.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "בכרטיסים ובמיקוד, התרגיל הבא עולה מעצמו כשהמנוחה אחרי הסט האחרון נגמרת. הידיים נשארות במגנזיום.",
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "קטע מוקלט מתנגן במקום המשפט. עד {0} כאן, {1} שניות כל אחד. הקטעים שלכם נשארים שלכם: הם מסתנכרנים רק למכשירים שלכם ולעולם לא משותפים.",
   "Add a line": "הוספת משפט",

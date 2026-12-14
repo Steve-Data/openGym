@@ -5722,6 +5722,8 @@ export default {
   "Bands every set starts with": "Bandes amb què comença cada sèrie",
   "Metres": "Metres",
   "Next exercise when the rest ends": "Exercici següent en acabar el descans",
+  "Prompt to finish after the last set": "Pregunta si vull acabar després de l’última sèrie",
+  "Ask whether to finish or continue when all sets are complete.": "Quan s’hagin completat totes les sèries, pregunta si vull acabar l’entrenament o continuar.",
   "In Cards and Focus, the next exercise comes up by itself once the rest after the last set runs out. Hands stay on the chalk.": "A les vistes Targetes i Enfocament, l'exercici següent apareix automàticament un cop s'acaba el descans de l'última sèrie. No cal deixar el magnesi.",
   "A clip plays instead of the line. Up to {0} here, {1} seconds each. Your clips stay yours: they sync to your own devices and are never shared.": "Es reprodueix un clip d'àudio en lloc de la frase. Fins a {0} clips aquí, de {1} segons cadascun. Els clips són només teus: se sincronitzen entre els teus dispositius i no es comparteixen mai.",
   "Add a line": "Afegeix una frase",
