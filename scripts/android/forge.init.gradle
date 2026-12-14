@@ -1,0 +1,17 @@
+// Opt in with -I ../../scripts/android/forge.init.gradle from frontend/android.
+// The installed fork and its Wear companion must retain their original package ID.
+gradle.beforeProject { p ->
+    if (p.path in [':app', ':wear']) {
+        p.pluginManager.withPlugin('com.android.application') {
+            p.androidComponents.finalizeDsl { dsl ->
+                if (dsl.defaultConfig.applicationId != 'ch.duartesantos.opengym') {
+                    throw new GradleException('Review the upstream application ID before building Forge')
+                }
+                def release = dsl.buildTypes.getByName('release')
+                release.applicationIdSuffix = '.test'
+                release.debuggable = false
+                dsl.sourceSets.getByName('release').res.srcDir(p.rootProject.file('../../scripts/android/forge-res'))
+            }
+        }
+    }
+}

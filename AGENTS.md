@@ -24,6 +24,13 @@
 6. Before deployment, pause writes, export full JSON and retain a consistent server data snapshot including media, secrets and configuration, previous image digests and the last working APK. Rehearse recovery on a copy. Require explicit approval for hardware, deployment and production writes.
 7. To reject a candidate, switch back to the original branch. Keep main on the stable tag. After promotion, revert the integration merge with git revert -m 1 on a review branch, accounting for any separately merged patches. For a deployed rollback, stop sync, preserve newer data, restore matching web/API/MCP images and if necessary the matching snapshot in isolation. Reconcile later edits before reconnecting. Android may refuse downgrades. Rebuild the previous code with the same ID and signer and a higher version code, test import on a copy, then verify logs, plans, settings, sync and MCP. Never uninstall or clear storage as a rollback shortcut.
 
+## openGym Forge packaging
+
+- The installed fork uses `ch.duartesantos.opengym.test` on both devices. Keep this ID even on non-debuggable builds. Verify the SHA-256 certificate fingerprint against the archived installed APK before each release. The fork key is distinct from the workstation's default debug key. Never regenerate it or use the default key for deployment.
+- After the mobile bundle and baseline checks, from `frontend/android` run `./gradlew -I ../../scripts/android/forge.init.gradle :app:assembleSideloadRelease :wear:assembleRelease`. The opt-in overlay supplies the Forge labels and package suffix. Normal upstream build tasks without the overlay keep their upstream identities.
+- Sign the aligned unsigned releases with the existing fork key using `apksigner` outside Git. Check both APKs with `apksigner verify --print-certs` and `aapt dump badging`. Require matching signers and IDs, the Forge label, no debuggable flag and increasing codes on each device. Test upgrades and rollback on an isolated emulator first. Distribute the phone and watch APKs separately. Skip the upstream APK updater on the fork.
+- A rollback build consumes a higher version code. Check the installed code again before returning to a later release. Release builds disable `run-as`, so verify an in-app JSON export and any media backup before future upgrades.
+
 ## Feature scope
 
 - Make the last-set workout completion prompt optional and off by default. Reuse the existing workout completion and save paths.
